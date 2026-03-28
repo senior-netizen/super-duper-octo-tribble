@@ -1,0 +1,10 @@
+{
+  "companyId": "northstar",
+  "companyName": "Northstar Auctions",
+  "logoUrl": "https://cdn.example.com/logos/northstar.svg",
+  "currency": "USD",
+  "theme": {
+    "primaryColor": "#0A84FF",
+    "backgroundColor": "#FFFFFF"
+  }
+}
