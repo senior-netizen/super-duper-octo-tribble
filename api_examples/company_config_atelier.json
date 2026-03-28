@@ -1,0 +1,10 @@
+{
+  "companyId": "atelier",
+  "companyName": "Atelier House",
+  "logoUrl": "https://cdn.example.com/logos/atelier.svg",
+  "currency": "EUR",
+  "theme": {
+    "primaryColor": "#111111",
+    "backgroundColor": "#FAFAF7"
+  }
+}
